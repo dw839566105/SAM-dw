@@ -1,0 +1,31 @@
+# Output directories
+output/
+hk_output/
+hk_output_coarse/
+dataset_output/
+
+# Model checkpoints
+*.pth
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+
+# Dataset downloads
+data/
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# Conda
+.env/
+
+# OS
+Thumbs.db
+Desktop.ini
